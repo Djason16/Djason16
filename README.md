@@ -183,6 +183,25 @@ All four are free to start, with a Pro plan on **[tools.djason-chery.dev](https:
 </p>
 </td>
 </tr>
+<!-- Minuit Pile -->
+<tr>
+<td width="96" align="center" valign="top"><a href="https://minuit-pile.djason-chery.dev" title="Open the live demo Minuit Pile"><img src="assets/icons/minuit-pile.png" alt="Minuit Pile icon" title="Minuit Pile" width="64" /></a></td>
+<td valign="top">
+<a href="https://minuit-pile.djason-chery.dev" title="Open the live demo Minuit Pile"><img src="https://img.shields.io/badge/DEMO-MINUIT%20PILE-ff4f2b?style=for-the-badge&amp;labelColor=111417" alt="Minuit Pile" title="Minuit Pile" /></a><br />
+<b>Bike couriers, day and night</b>
+<p>Demo website of fictional bike couriers in Lyon: a departure every thirty minutes with a live clock, delivery map with times and prices, and a real request form checked by the API, saved in PostgreSQL and erased after thirty days.</p>
+<img src="https://img.shields.io/badge/Next.js-111417?style=flat-square&amp;logo=nextdotjs&amp;logoColor=ff4f2b" alt="Next.js" title="Next.js" />
+<img src="https://img.shields.io/badge/NestJS-111417?style=flat-square&amp;logo=nestjs&amp;logoColor=ff4f2b" alt="NestJS" title="NestJS" />
+<img src="https://img.shields.io/badge/TypeScript-111417?style=flat-square&amp;logo=typescript&amp;logoColor=ff4f2b" alt="TypeScript" title="TypeScript" />
+<img src="https://img.shields.io/badge/PostgreSQL-111417?style=flat-square&amp;logo=postgresql&amp;logoColor=ff4f2b" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://img.shields.io/badge/Vercel-111417?style=flat-square&amp;logo=vercel&amp;logoColor=ff4f2b" alt="Vercel" title="Vercel" />
+<img src="https://img.shields.io/badge/Lighthouse-97%2B-ff4f2b?style=flat-square&amp;labelColor=111417&amp;logo=lighthouse&amp;logoColor=ff4f2b" alt="Lighthouse 97+" title="Lighthouse 97+" />
+<p>
+<a href="https://minuit-pile.djason-chery.dev" title="Open the live demo Minuit Pile"><img src="https://img.shields.io/badge/Live%20demo%20%E2%86%92-ff4f2b?style=for-the-badge" alt="Live demo" title="Open the live demo Minuit Pile" /></a>
+<a href="https://github.com/Djason16/minuit-pile" title="Minuit Pile on GitHub"><img src="https://img.shields.io/badge/Source%20code-111417?style=for-the-badge&amp;logo=github&amp;logoColor=eef1f3" alt="Source code" title="Minuit Pile on GitHub" /></a>
+</p>
+</td>
+</tr>
 </table>
 
 <br />
@@ -197,23 +216,31 @@ All four are free to start, with a Pro plan on **[tools.djason-chery.dev](https:
 <img src="https://img.shields.io/badge/SvelteKit-111417?style=flat-square&amp;logo=svelte&amp;logoColor=7ee6a8" alt="SvelteKit" title="SvelteKit" />
 <img src="https://img.shields.io/badge/Qwik-111417?style=flat-square&amp;logo=qwik&amp;logoColor=7ee6a8" alt="Qwik" title="Qwik" />
 <img src="https://img.shields.io/badge/GSAP-111417?style=flat-square&amp;logo=greensock&amp;logoColor=7ee6a8" alt="GSAP" title="GSAP" />
+<img src="https://img.shields.io/badge/Zustand-111417?style=flat-square" alt="Zustand" title="Zustand" />
+<img src="https://img.shields.io/badge/Leaflet-111417?style=flat-square&amp;logo=leaflet&amp;logoColor=7ee6a8" alt="Leaflet" title="Leaflet" />
 </td>
 </tr>
 <tr>
 <td width="150" valign="top"><sub><b>BACK END &AMP; DATA</b></sub></td>
 <td valign="top">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,adonis,php,laravel,symfony,mysql,sqlite&amp;theme=dark&amp;perline=14" alt="Node.js, Express, NestJS, AdonisJS, PHP, Laravel, Symfony, MySQL, SQLite" title="Node.js, Express, NestJS, AdonisJS, PHP, Laravel, Symfony, MySQL, SQLite" height="40" /><br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,adonis,php,laravel,symfony,mysql,postgres,sqlite&amp;theme=dark&amp;perline=14" alt="Node.js, Express, NestJS, AdonisJS, PHP, Laravel, Symfony, MySQL, PostgreSQL, SQLite" title="Node.js, Express, NestJS, AdonisJS, PHP, Laravel, Symfony, MySQL, PostgreSQL, SQLite" height="40" /><br />
 <img src="https://img.shields.io/badge/Nitro-111417?style=flat-square" alt="Nitro" title="Nitro" />
 <img src="https://img.shields.io/badge/Slim-111417?style=flat-square" alt="Slim" title="Slim" />
 <img src="https://img.shields.io/badge/Stripe-111417?style=flat-square&amp;logo=stripe&amp;logoColor=7ee6a8" alt="Stripe" title="Stripe" />
+<img src="https://img.shields.io/badge/PayPal-111417?style=flat-square&amp;logo=paypal&amp;logoColor=7ee6a8" alt="PayPal" title="PayPal" />
+<img src="https://img.shields.io/badge/Neon-111417?style=flat-square&amp;logo=neon&amp;logoColor=7ee6a8" alt="Neon" title="Neon" />
+<img src="https://img.shields.io/badge/Brevo-111417?style=flat-square&amp;logo=brevo&amp;logoColor=7ee6a8" alt="Brevo" title="Brevo" />
 </td>
 </tr>
 <tr>
 <td width="150" valign="top"><sub><b>TOOLS &AMP; HOSTING</b></sub></td>
 <td valign="top">
-<img src="https://skillicons.dev/icons?i=git,github,docker,powershell,postman,figma,vscode&amp;theme=dark&amp;perline=14" alt="Git, GitHub, Docker, PowerShell, Postman, Figma, VS Code" title="Git, GitHub, Docker, PowerShell, Postman, Figma, VS Code" height="40" /><br />
+<img src="https://skillicons.dev/icons?i=git,github,docker,powershell,postman,figma,vscode,vercel,cloudflare&amp;theme=dark&amp;perline=14" alt="Git, GitHub, Docker, PowerShell, Postman, Figma, VS Code, Vercel, Cloudflare" title="Git, GitHub, Docker, PowerShell, Postman, Figma, VS Code, Vercel, Cloudflare" height="40" /><br />
 <img src="https://img.shields.io/badge/Infomaniak-111417?style=flat-square&amp;logo=infomaniak&amp;logoColor=7ee6a8" alt="Infomaniak" title="Infomaniak" />
 <img src="https://img.shields.io/badge/o2switch-111417?style=flat-square" alt="o2switch" title="o2switch" />
+<img src="https://img.shields.io/badge/Playwright-111417?style=flat-square" alt="Playwright" title="Playwright" />
+<img src="https://img.shields.io/badge/Lighthouse-111417?style=flat-square&amp;logo=lighthouse&amp;logoColor=7ee6a8" alt="Lighthouse" title="Lighthouse" />
+<img src="https://img.shields.io/badge/ESLint-111417?style=flat-square&amp;logo=eslint&amp;logoColor=7ee6a8" alt="ESLint" title="ESLint" />
 </td>
 </tr>
 <tr>

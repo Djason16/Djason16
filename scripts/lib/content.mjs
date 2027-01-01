@@ -30,8 +30,8 @@ export const SECTIONS = [
     },
     {
         slug: 'work',
-        en: { label: 'Featured work', title: 'Selected projects', text: 'My portfolio and back office, and two demo sites, live and open source.' },
-        fr: { label: 'Projets à la une', title: 'Projets phares', text: 'Mon portfolio et mon back office, et deux sites de démonstration, en ligne et open source.' },
+        en: { label: 'Featured work', title: 'Selected projects', text: 'My portfolio and back office, and three demo sites, live and open source.' },
+        fr: { label: 'Projets à la une', title: 'Projets phares', text: 'Mon portfolio et mon back office, et trois sites de démonstration, en ligne et open source.' },
     },
     {
         slug: 'stack',
